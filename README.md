@@ -1,2 +1,9 @@
-# Post-Apocalyptic-Image-Processing
-the project explores dystopian themes through digital artwork. like:  Dystopian Bridge: A decaying bridge and rusty car; isolation under a crimson sky.  Radiation Metropolis: A ruined city with a radiation warning; civilization's collapse.  Techniques: layer blending and lighting enhance depth, evoking themes of societal and environmental decay.
+# Post-Apocalyptic Image Processing
+
+Collection of Python scripts for digital image compositing, background removal, filtering, and post-apocalyptic scene creation.
+
+## Scripts
+- `AbandonedFactory.py`, `ManDesertShack.py`, `NukedCity.py`, `ZombieApocolypse.py` — Scene compositions.
+- `RemoveBack.py`, `RemoveBackgroundManual.py`, `RemoveBackgroundRunningMan.py`, `RemoveBackgroundScientist.py`, `RemoveManBG.py` — Background removal.
+- `BilateralFilter.py`, `DarkenImage.py`, `YellowFilter.py`, `SharpenRunningMan.py`, `SharpenScientist.py` — Filtering and sharpening.
+- `AddObject.py`, `BeakerLights.py`, `CropManual.py`, `DesertParticles.py`, `Earthquake.py`, `InsertCloud.py`, `Transparent.py` — Effects and compositing.
