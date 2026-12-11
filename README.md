@@ -1,9 +1,11 @@
-# Post-Apocalyptic Image Processing
+# Post-Apocalyptic Digital Image Compositing
 
-Collection of Python scripts for digital image compositing, background removal, filtering, and post-apocalyptic scene creation.
+A Python image processing project focused on dystopian and post-apocalyptic visual effects, combining layer blending, color grading, lighting, and background removal.
 
-## Scripts
-- `AbandonedFactory.py`, `ManDesertShack.py`, `NukedCity.py`, `ZombieApocolypse.py` — Scene compositions.
-- `RemoveBack.py`, `RemoveBackgroundManual.py`, `RemoveBackgroundRunningMan.py`, `RemoveBackgroundScientist.py`, `RemoveManBG.py` — Background removal.
-- `BilateralFilter.py`, `DarkenImage.py`, `YellowFilter.py`, `SharpenRunningMan.py`, `SharpenScientist.py` — Filtering and sharpening.
-- `AddObject.py`, `BeakerLights.py`, `CropManual.py`, `DesertParticles.py`, `Earthquake.py`, `InsertCloud.py`, `Transparent.py` — Effects and compositing.
+## Key Capabilities
+- **Scene Compositions:** `AbandonedFactory.py`, `ManDesertShack.py`, `NukedCity.py`, `ZombieApocolypse.py`
+- **Background Removal:** `RemoveBack.py`, `RemoveBackgroundManual.py`, `RemoveBackgroundRunningMan.py`, `RemoveBackgroundScientist.py`, `RemoveManBG.py`
+- **Effects & Filtering:** `BilateralFilter.py`, `DarkenImage.py`, `YellowFilter.py`, `BeakerLights.py`, `DesertParticles.py`, `Earthquake.py`, `InsertCloud.py`, `Transparent.py`
+
+## Tech Stack
+- Python 3, OpenCV, NumPy, Pillow
